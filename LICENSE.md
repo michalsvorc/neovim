@@ -23,3 +23,21 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Third-Party Materials
+
+### LuaRocks Lua Style Guide
+
+Source: https://github.com/luarocks/lua-style-guide
+
+This project follows coding conventions based on the LuaRocks Lua Style Guide.
+
+A local copy is included as `STYLEGUIDE.md` and contains project-specific modifications.
+
+The LuaRocks Lua Style Guide is a third-party work and is not covered by the project's
+MIT License merely by being referenced here. Any applicable copyright and licensing
+terms for the original material remain with their respective rights holders.
+
+Project-specific modifications are maintained by this project and are subject
+to the project's license to the extent that the project has the rights to license
+those modifications.
