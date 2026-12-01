@@ -799,9 +799,9 @@ on other resources.
 ## Static checking
 
 * Use [Lua Language Server](https://github.com/LuaLS/lua-language-server)
-  for diagnostics when available.
+for diagnostics when available.
 
 * Review diagnostics and fix genuine issues. Suppress warnings only when
-  they are intentional or incorrect.
+they are intentional or incorrect.
 
 * Configure the server to recognize Neovim's Lua environment when needed.
