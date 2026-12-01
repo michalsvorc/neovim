@@ -790,21 +790,11 @@ dealing with memory only. There is no guarantees as to when the garbage
 collector will be invoked, and memory pressure does not correlate to pressure
 on other resources. 
 
-## File structure
+## File naming
 
 * Lua filenames should use lowercase.
 
-* Keep `init.lua` at the configuration root for initialization.
-
-* Place startup scripts in `plugin/`, grouped by purpose. Numeric prefixes
-  may make their loading order explicit.
-
-* Place reusable Lua modules in `lua/` and load them with `require()`.
-
-* Use `after/` for settings that need to supplement or override runtime
-  files, such as `after/ftplugin/` or `after/lsp/`.
-
-* Create directories only when needed.
+* Use `snake_case` for multiword filenames, such as `file_utils.lua`.
 
 ## Static checking
 
